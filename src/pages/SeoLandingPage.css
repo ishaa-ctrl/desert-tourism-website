@@ -1,0 +1,254 @@
+.seo-content-section {
+  padding: 84px 0;
+  background: var(--white);
+}
+
+.seo-content-grid {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 52px;
+  align-items: start;
+}
+
+.seo-articles-col {
+  display: flex;
+  flex-direction: column;
+  gap: 36px;
+}
+
+.seo-block h2 {
+  font-family: var(--font-serif);
+  font-size: clamp(1.7rem, 2.8vw, 2.3rem);
+  color: var(--navy);
+  margin-bottom: 14px;
+  line-height: 1.18;
+}
+
+.seo-block p {
+  color: var(--muted);
+  font-size: 1.02rem;
+  line-height: 1.7;
+  margin-bottom: 18px;
+}
+
+.seo-points-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+}
+
+.seo-points-list li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 14.5px;
+  font-weight: 600;
+  color: var(--navy);
+}
+
+.seo-check-badge {
+  width: 24px;
+  height: 24px;
+  border-radius: 999px;
+  background: var(--cream);
+  color: var(--gold);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.seo-cta-inline {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding-top: 8px;
+}
+
+.seo-image-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.seo-figure {
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-md);
+}
+
+.seo-figure img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+}
+
+.seo-local-box {
+  background: var(--navy);
+  color: var(--white);
+  padding: 24px;
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-md);
+}
+
+.seo-local-box h3 {
+  font-family: var(--font-serif);
+  font-size: 1.4rem;
+  color: var(--gold-bright);
+  margin-bottom: 12px;
+}
+
+.seo-local-box p {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  font-size: 13.5px;
+  color: rgba(255, 255, 255, 0.85);
+  margin-bottom: 8px;
+}
+
+.seo-local-box svg {
+  color: var(--gold-bright);
+  flex-shrink: 0;
+  margin-top: 3px;
+}
+
+.seo-local-box a:hover {
+  text-decoration: underline;
+  color: var(--gold-bright);
+}
+
+/* FAQ */
+.seo-faq-section {
+  padding: 80px 0;
+  background: var(--cream);
+}
+
+.seo-faq-container {
+  max-width: 840px;
+}
+
+.seo-faq-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.seo-faq-item {
+  background: var(--white);
+  border-radius: var(--radius-md);
+  border: 1px solid rgba(8, 34, 63, 0.08);
+  overflow: hidden;
+}
+
+.seo-faq-trigger {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 20px 24px;
+  border: none;
+  background: transparent;
+  text-align: left;
+  color: var(--navy);
+}
+
+.seo-faq-trigger h3 {
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.seo-faq-chevron {
+  color: var(--gold);
+  flex-shrink: 0;
+  transition: transform 0.2s ease;
+}
+
+.seo-faq-chevron.is-open {
+  transform: rotate(180deg);
+}
+
+.seo-faq-panel {
+  overflow: hidden;
+}
+
+.seo-faq-panel p {
+  padding: 0 24px 20px;
+  font-size: 14.5px;
+  color: var(--muted);
+  line-height: 1.65;
+}
+
+/* Related Links */
+.seo-related-section {
+  padding: 80px 0;
+  background: var(--white);
+}
+
+.seo-related-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.seo-related-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 26px;
+  border-radius: var(--radius-md);
+  background: var(--cream);
+  border: 1px solid rgba(8, 34, 63, 0.08);
+  transition: transform 0.22s ease, box-shadow 0.22s ease;
+}
+
+.seo-related-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+}
+
+.seo-related-card h3 {
+  font-family: var(--font-serif);
+  font-size: 1.38rem;
+  color: var(--navy);
+  margin-bottom: 8px;
+}
+
+.seo-related-card p {
+  font-size: 13.5px;
+  color: var(--muted);
+  flex: 1;
+  margin-bottom: 16px;
+}
+
+.seo-related-arrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  color: var(--gold);
+}
+
+@media (max-width: 920px) {
+  .seo-content-grid {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+  .seo-related-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .seo-content-section,
+  .seo-faq-section,
+  .seo-related-section {
+    padding: 58px 0;
+  }
+}

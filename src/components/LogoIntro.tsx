@@ -13,7 +13,7 @@ export function LogoIntro({ visible, onComplete }: LogoIntroProps) {
 
   useEffect(() => {
     if (!visible) return;
-    const duration = prefersReduced ? 400 : 2100;
+    const duration = prefersReduced ? 350 : 1550;
     const timer = window.setTimeout(onComplete, duration);
     return () => window.clearTimeout(timer);
   }, [visible, onComplete, prefersReduced]);
@@ -23,21 +23,20 @@ export function LogoIntro({ visible, onComplete }: LogoIntroProps) {
       {visible && (
         <motion.div
           className="logo-intro-overlay"
-          role="dialog"
-          aria-label="Desert Tourism LLC Welcome Intro"
+          aria-hidden="true"
           initial={{ opacity: 1 }}
           exit={
             prefersReduced
               ? { opacity: 0, transition: { duration: 0.25 } }
               : {
                   clipPath: 'inset(0 0 100% 0)',
-                  opacity: 0.9,
-                  transition: { duration: 0.72, ease: [0.77, 0, 0.175, 1] },
+                  opacity: 0.92,
+                  transition: { duration: 0.6, ease: [0.77, 0, 0.175, 1] },
                 }
           }
         >
-          <div className="intro-ambient-glow" aria-hidden="true" />
-          <div className="intro-grid-pattern" aria-hidden="true" />
+          <div className="intro-ambient-glow" />
+          <div className="intro-grid-pattern" />
 
           <div className="intro-center">
             <motion.div
@@ -45,22 +44,22 @@ export function LogoIntro({ visible, onComplete }: LogoIntroProps) {
               initial={
                 prefersReduced
                   ? { opacity: 1 }
-                  : { opacity: 0, scale: 0.86, y: 18 }
+                  : { opacity: 0, scale: 0.88, y: 16 }
               }
               animate={{ opacity: 1, scale: 1, y: 0 }}
-              transition={{ duration: 0.75, ease: [0.22, 1, 0.36, 1] }}
+              transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
             >
               <motion.div
                 className="intro-ring"
-                initial={{ scale: 0.8, opacity: 0 }}
-                animate={{ scale: 1.08, opacity: 1 }}
-                transition={{ duration: 1.2, ease: [0.22, 1, 0.36, 1] }}
-                aria-hidden="true"
+                initial={{ scale: 0.82, opacity: 0 }}
+                animate={{ scale: 1.07, opacity: 1 }}
+                transition={{ duration: 0.95, ease: [0.22, 1, 0.36, 1] }}
               />
               <img
                 src={BUSINESS_INFO.logo}
                 alt={BUSINESS_INFO.name}
                 className="intro-logo-img"
+                decoding="async"
               />
             </motion.div>
 
@@ -69,20 +68,19 @@ export function LogoIntro({ visible, onComplete }: LogoIntroProps) {
               initial={prefersReduced ? { scaleX: 1 } : { scaleX: 0 }}
               animate={{ scaleX: 1 }}
               transition={{
-                duration: 0.85,
-                delay: 0.35,
+                duration: 0.7,
+                delay: 0.25,
                 ease: [0.22, 1, 0.36, 1],
               }}
-              aria-hidden="true"
             />
 
             <motion.p
               className="intro-tagline"
-              initial={prefersReduced ? { opacity: 1 } : { opacity: 0, y: 14 }}
+              initial={prefersReduced ? { opacity: 1 } : { opacity: 0, y: 12 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{
-                duration: 0.65,
-                delay: 0.55,
+                duration: 0.55,
+                delay: 0.42,
                 ease: [0.22, 1, 0.36, 1],
               }}
             >
@@ -92,21 +90,12 @@ export function LogoIntro({ visible, onComplete }: LogoIntroProps) {
             <motion.span
               className="intro-sub"
               initial={prefersReduced ? { opacity: 1 } : { opacity: 0 }}
-              animate={{ opacity: 0.75 }}
-              transition={{ duration: 0.6, delay: 0.8 }}
+              animate={{ opacity: 0.78 }}
+              transition={{ duration: 0.5, delay: 0.6 }}
             >
               Sharjah • Dubai • Abu Dhabi • UAE
             </motion.span>
           </div>
-
-          <button
-            type="button"
-            className="intro-skip-btn"
-            onClick={onComplete}
-            aria-label="Skip intro animation"
-          >
-            Skip Intro →
-          </button>
         </motion.div>
       )}
     </AnimatePresence>
