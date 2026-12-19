@@ -1,0 +1,186 @@
+.enquiry-form-card {
+  background: var(--white);
+  border-radius: var(--radius-lg);
+  padding: 34px;
+  box-shadow: var(--shadow-lg);
+  border: 1px solid rgba(8, 34, 63, 0.08);
+}
+
+.enquiry-form-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding-bottom: 18px;
+  margin-bottom: 22px;
+  border-bottom: 1px solid var(--border);
+}
+
+.form-badge {
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  color: var(--navy);
+  text-transform: uppercase;
+}
+
+.form-sub {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--gold);
+  background: var(--cream);
+  padding: 5px 12px;
+  border-radius: 999px;
+}
+
+.enquiry-fields-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+.field-label {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--navy);
+  letter-spacing: 0.3px;
+}
+
+.field-full {
+  grid-column: 1 / -1;
+}
+
+.field-label input,
+.field-label textarea {
+  width: 100%;
+  padding: 13px 15px;
+  border-radius: 12px;
+  border: 1.5px solid rgba(8, 34, 63, 0.14);
+  background: #fbfcfd;
+  font-family: inherit;
+  font-size: 14px;
+  color: var(--text);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+}
+
+.field-label input:focus,
+.field-label textarea:focus {
+  outline: none;
+  border-color: var(--gold);
+  background: var(--white);
+  box-shadow: 0 0 0 4px rgba(189, 133, 24, 0.12);
+}
+
+.custom-dropdown {
+  position: relative;
+}
+
+.dropdown-trigger {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 13px 15px;
+  border-radius: 12px;
+  border: 1.5px solid rgba(8, 34, 63, 0.14);
+  background: #fbfcfd;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text);
+  text-align: left;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.dropdown-trigger.is-open {
+  border-color: var(--gold);
+  background: var(--white);
+  box-shadow: 0 0 0 4px rgba(189, 133, 24, 0.12);
+}
+
+.dropdown-trigger .is-placeholder {
+  color: #8b95a5;
+}
+
+.dropdown-chevron {
+  color: var(--muted);
+  transition: transform 0.2s ease;
+}
+
+.dropdown-chevron.rotated {
+  transform: rotate(180deg);
+}
+
+.dropdown-menu {
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 0;
+  right: 0;
+  z-index: 40;
+  max-height: 240px;
+  overflow-y: auto;
+  background: var(--white);
+  border-radius: 14px;
+  border: 1px solid rgba(8, 34, 63, 0.12);
+  box-shadow: 0 20px 44px rgba(7, 28, 52, 0.16);
+  padding: 6px;
+}
+
+.dropdown-option {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 12px;
+  border-radius: 9px;
+  border: none;
+  background: transparent;
+  font-size: 13.5px;
+  font-weight: 500;
+  color: var(--text);
+  text-align: left;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.dropdown-option:hover {
+  background: var(--cream);
+  color: var(--navy);
+}
+
+.dropdown-option.is-selected {
+  background: rgba(189, 133, 24, 0.12);
+  color: var(--gold);
+  font-weight: 700;
+}
+
+.enquiry-submit-btn {
+  width: 100%;
+  margin-top: 20px;
+  padding: 16px 26px;
+  font-size: 13.5px;
+}
+
+.enquiry-form-note {
+  margin-top: 14px;
+  font-size: 12.5px;
+  color: var(--muted);
+  text-align: center;
+}
+
+.enquiry-form-note a {
+  color: var(--navy);
+  font-weight: 700;
+  text-decoration: underline;
+}
+
+@media (max-width: 640px) {
+  .enquiry-form-card {
+    padding: 24px 18px;
+  }
+  .enquiry-fields-grid {
+    grid-template-columns: 1fr;
+  }
+}

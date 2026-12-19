@@ -1,0 +1,138 @@
+.services-list-section {
+  padding: 86px 0;
+  background: var(--cream);
+}
+
+.services-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.service-detail-card {
+  background: var(--white);
+  border-radius: var(--radius-md);
+  padding: 30px 26px;
+  border: 1px solid rgba(8, 34, 63, 0.07);
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.service-detail-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-md);
+}
+
+.service-detail-head {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 16px;
+}
+
+.service-detail-icon {
+  width: 50px;
+  height: 50px;
+  border-radius: 14px;
+  background: rgba(189, 133, 24, 0.12);
+  color: var(--gold);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.service-detail-head h3 {
+  font-family: var(--font-serif);
+  font-size: 1.5rem;
+  color: var(--navy);
+  line-height: 1.15;
+}
+
+.service-detail-desc {
+  font-size: 14.5px;
+  color: var(--muted);
+  margin-bottom: 20px;
+}
+
+.service-detail-points {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  margin-bottom: 24px;
+  flex: 1;
+}
+
+.service-detail-points li {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--navy);
+}
+
+.service-detail-points svg {
+  color: var(--gold);
+  flex-shrink: 0;
+}
+
+.service-card-btn {
+  width: 100%;
+  font-size: 12px;
+  padding: 12px 18px;
+}
+
+/* Audience Banner */
+.services-audience-section {
+  padding: 80px 0;
+  background: var(--white);
+}
+
+.audience-banner {
+  background: linear-gradient(135deg, var(--navy) 0%, #123c69 100%);
+  border-radius: var(--radius-lg);
+  padding: 48px 52px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 28px;
+  box-shadow: var(--shadow-lg);
+}
+
+.audience-banner-copy {
+  max-width: 640px;
+}
+
+.audience-banner-copy .section-title {
+  margin: 10px 0 14px;
+}
+
+.audience-banner-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+@media (max-width: 980px) {
+  .services-cards-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .audience-banner {
+    padding: 36px 26px;
+  }
+}
+
+@media (max-width: 640px) {
+  .services-list-section,
+  .services-audience-section {
+    padding: 60px 0;
+  }
+  .services-cards-grid {
+    grid-template-columns: 1fr;
+  }
+}

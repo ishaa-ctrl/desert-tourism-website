@@ -1,0 +1,111 @@
+.contact-main-section {
+  padding: 84px 0 96px;
+  background: var(--cream);
+}
+
+.contact-main-grid {
+  display: grid;
+  grid-template-columns: 0.92fr 1.08fr;
+  gap: 48px;
+  align-items: start;
+}
+
+.contact-info-col .section-title {
+  margin: 10px 0 16px;
+}
+
+.contact-lead {
+  color: var(--muted);
+  font-size: 1rem;
+  margin-bottom: 28px;
+}
+
+.contact-methods {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.contact-method-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 18px 20px;
+  border-radius: var(--radius-md);
+  background: var(--white);
+  border: 1px solid rgba(8, 34, 63, 0.08);
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+}
+
+.contact-method-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-md);
+  border-color: rgba(189, 133, 24, 0.35);
+}
+
+.contact-method-card.is-whatsapp {
+  background: linear-gradient(135deg, #169c4b 0%, #12803e 100%);
+  color: var(--white);
+  border-color: transparent;
+}
+
+.method-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: var(--cream);
+  color: var(--gold);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.contact-method-card.is-whatsapp .method-icon {
+  background: rgba(255, 255, 255, 0.18);
+  color: var(--white);
+}
+
+.contact-method-card strong {
+  display: block;
+  font-size: 14px;
+  font-weight: 800;
+  margin-bottom: 2px;
+}
+
+.contact-method-card span {
+  display: block;
+  font-size: 14.5px;
+  font-weight: 600;
+  line-height: 1.45;
+}
+
+.contact-method-card small {
+  display: block;
+  font-size: 12px;
+  opacity: 0.78;
+  margin-top: 3px;
+}
+
+.maps-link-inline {
+  display: inline-flex !important;
+  align-items: center;
+  gap: 5px;
+  color: var(--gold);
+  font-weight: 700;
+  opacity: 1 !important;
+}
+
+@media (max-width: 960px) {
+  .contact-main-grid {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+}
+
+@media (max-width: 640px) {
+  .contact-main-section {
+    padding: 58px 0 72px;
+  }
+}

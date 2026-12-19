@@ -1,0 +1,68 @@
+.page-hero {
+  position: relative;
+  padding: 78px 0 72px;
+  background: radial-gradient(circle at top right, #123c69 0%, var(--navy) 60%, var(--navy-deep) 100%);
+  color: var(--white);
+  overflow: hidden;
+}
+
+.page-hero-bg {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  opacity: 0.24;
+  transform: scale(1.03);
+}
+
+.page-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(120deg, rgba(5, 22, 41, 0.92) 0%, rgba(8, 34, 63, 0.78) 100%);
+}
+
+.page-hero-inner {
+  position: relative;
+  z-index: 2;
+  max-width: 780px;
+}
+
+.page-breadcrumb {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.68);
+  margin-bottom: 18px;
+}
+
+.page-breadcrumb a:hover {
+  color: var(--gold-bright);
+}
+
+.page-breadcrumb span {
+  color: var(--gold-bright);
+}
+
+.page-hero-title {
+  margin-top: 10px;
+  font-family: var(--font-serif);
+  font-size: clamp(2.3rem, 4.6vw, 3.8rem);
+  font-weight: 700;
+  line-height: 1.08;
+  letter-spacing: -0.015em;
+}
+
+.page-hero-subtitle {
+  margin-top: 16px;
+  font-size: 1.08rem;
+  color: rgba(255, 255, 255, 0.8);
+  max-width: 620px;
+}
+
+@media (max-width: 640px) {
+  .page-hero {
+    padding: 56px 0 52px;
+  }
+}
